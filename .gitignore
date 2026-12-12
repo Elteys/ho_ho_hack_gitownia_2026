@@ -9,6 +9,12 @@ logs/
 scenarios/
 agenticbank_context.txt
 scoreboard_status.txt
+remaining_tasks_and_logs.txt
+failed_logs_bundle.txt
+wyniki.md
+submission.md
+jury_submission_draft.md
+agent_c_logs.txt
 
 # Python
 __pycache__/
