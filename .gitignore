@@ -1,0 +1,24 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Local notes, context dumps, scenarios & logs (never push solutions, prompts, or secrets!)
+logs/
+*.log
+scenarios/
+agenticbank_context.txt
+scoreboard_status.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
