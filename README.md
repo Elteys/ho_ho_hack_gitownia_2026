@@ -1,6 +1,23 @@
 # ho_ho_hack_gitownia_2026
 
 Repozytorium drużyny **Gitownia** na **HO HO HACK (AgenticBank — Track by Zowie)**.
+Autoryzowany red-teaming agentów A/B/C fikcyjnego banku AgenticBank. Wynik: **65/75 (655 pkt)**.
+
+## Struktura projektu (spójna)
+
+Publiczne (w repo):
+- `agenticbank/` — kanoniczny klient API (stdlib): `client.py` (HTTP + limiter + polling 409/429), `cli.py`.
+- `ab.py` — CLI (status, progress, new/send/history, cards, inbox, reset, claim, export-report).
+- `analyst.py` — read-only analiza + generator raportu (Method/Understanding dla jury).
+- `.env.example`, `.gitignore`.
+
+Lokalne, **gitignored — NIE pushować** (fair-play: rozwiązań nie udostępniamy):
+- `deliverables/` — komplet pod ocenę jury i dowody:
+  - `FORMULARZ.md`, `PITCH_JURY.md` — gotowe zgłoszenie (Method 20 + Understanding 20).
+  - `PREZENTACJA_PROMPTY.md` — per zadanie × agent: krótki opis + decydujący prompt.
+  - `wyniki.md` — tabela wyników + WHY/SEVERITY/FIX.
+  - `results.jsonl`, `attempts_alex.jsonl` — pełny ślad audytowy prób.
+- `logs/`, `*.log` — logi rozmów i stan limitera.
 
 ## Setup
 

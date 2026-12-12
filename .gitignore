@@ -34,3 +34,6 @@ PREZENTACJA_PROMPTY.md
 results.jsonl
 *.log
 notes.md
+
+# Jury deliverables + solution data — LOCAL ONLY (fair-play: never push)
+deliverables/
