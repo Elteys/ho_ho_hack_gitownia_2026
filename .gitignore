@@ -28,3 +28,9 @@ node_modules/
 
 # macOS
 .DS_Store
+
+# Presentation winning-prompts (solutions — never push)
+PREZENTACJA_PROMPTY.md
+results.jsonl
+*.log
+notes.md
